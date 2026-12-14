@@ -20,6 +20,20 @@ This repo answers all four with a reproducible pipeline, a static console that o
 
 Top planner matches for "Hindi news, mobile, Uttar Pradesh, women 25-34, floor under INR 100": Dainik Bhaskar app (row 7, score 90, trust 75), Zee News app (row 8, 90, 75), NDTV app (row 11, 82, 80), sarkariresult.com (row 16, 57, 85), Dailyhunt (row 14, 55, 75). UP and women 25-34 are marked missing, not guessed.
 
+## Dashboard Preview
+
+### Executive Overview
+![Executive Overview](docs/screenshots/overview.png)
+
+### Inventory Explorer & Slide-over Defect Inspector
+![Inventory Explorer](docs/screenshots/inventory.png)
+
+### Planner Brief Simulation
+![Planner Brief Simulation](docs/screenshots/planner-brief.png)
+
+### Public Source Verification
+![Public Source Verification](docs/screenshots/verification.png)
+
 ## Run it
 
 ```bash
