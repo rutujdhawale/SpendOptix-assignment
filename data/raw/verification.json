@@ -1,0 +1,178 @@
+{
+  "collected_on": "2026-12-13",
+  "method": "Direct HTTP GET of each publisher's authorized seller file with a browser user-agent, saved verbatim under evidence/. No third-party API, no paid data source.",
+  "rows": [
+    {
+      "row": 9,
+      "site_or_app": "ndtv.com",
+      "claim": "Web display inventory, English, 45M reach, floor INR 80 CPM",
+      "sources": [
+        {
+          "type": "ads.txt",
+          "url": "https://ndtv.com/ads.txt",
+          "http_status": 200,
+          "file": "evidence/ads_ndtv.txt",
+          "lines": 1007
+        }
+      ],
+      "sellers_found": [
+        "google.com pub-7641565019577886 DIRECT",
+        "google.com pub-8609501543919728 DIRECT",
+        "rubiconproject.com 25472 DIRECT and RESELLER",
+        "pubmatic.com 165691 DIRECT",
+        "indexexchange.com 199221 DIRECT",
+        "appnexus.com 11901 DIRECT",
+        "openx.com 540225743 DIRECT",
+        "triplelift.com 11817 DIRECT",
+        "amazon-adsystem.com and teads.tv also present"
+      ],
+      "verdict": "verified_programmatic",
+      "conclusion": "NDTV web inventory is genuinely sold programmatically through multiple authorized sellers, including Google AdX publisher IDs and open-exchange SSPs. The row's core claim holds.",
+      "row_errors": [
+        "Language is listed as English only, while the NDTV app row (11) lists English and Hindi, so the dataset describes the same publisher inconsistently.",
+        "ndtv.in (row 10) is a separate row with the same display format and English label but a lower floor; it is the same publisher entity and should be linked, not sold as extra unique reach.",
+        "45M reach has no period, geography or unique-user definition, so it cannot be verified or added to the other NDTV rows.",
+        "No seller or deal identifier, so a planner cannot tell which of the 20+ sellers this floor refers to."
+      ]
+    },
+    {
+      "row": 6,
+      "site_or_app": "bhaskar.com",
+      "claim": "Web display inventory, Marathi, 31.5M reach, floor INR 60 CPM",
+      "sources": [
+        {
+          "type": "ads.txt",
+          "url": "https://www.bhaskar.com/ads.txt",
+          "http_status": 200,
+          "file": "evidence/ads_bhaskar.txt",
+          "lines": 1089
+        }
+      ],
+      "sellers_found": [
+        "google.com pub-3985955077200088 DIRECT",
+        "rubiconproject.com 9144 DIRECT",
+        "appnexus.com 8209 DIRECT and 10726 DIRECT",
+        "pubmatic.com 69363 DIRECT",
+        "indexexchange.com 187023 DIRECT",
+        "teads.tv 10948 DIRECT",
+        "openx.com 556580513 DIRECT",
+        "triplelift.com 9979 RESELLER"
+      ],
+      "verdict": "verified_programmatic",
+      "conclusion": "Bhaskar web inventory is genuinely sold programmatically through several authorized sellers. The programmatic claim holds; the language label does not.",
+      "row_errors": [
+        "Language is Marathi. Dainik Bhaskar is a Hindi-language daily and bhaskar.com publishes Hindi; a Marathi label would send a Hindi news buy away from this row or deliver it to the wrong audience.",
+        "Dainik Bhaskar app (row 7) is the same publisher entity, so rows 6 and 7 must be linked when calculating reach.",
+        "The floor (INR 60) is identical to eight other rows and looks like a default rather than a negotiated price.",
+        "Reach of 31.5M has no source, period or de-duplication rule."
+      ]
+    },
+    {
+      "row": 1,
+      "site_or_app": "JioHotstar",
+      "claim": "Mobile app OTT video, Hindi and English, 330M reach, floor INR 218 CPM",
+      "sources": [
+        {
+          "type": "app-ads.txt",
+          "url": "https://jiohotstar.com/app-ads.txt",
+          "http_status": 200,
+          "file": "evidence/appads_jiohotstar.txt",
+          "lines": 1234
+        },
+        {
+          "type": "app-ads.txt",
+          "url": "https://hotstar.com/app-ads.txt",
+          "http_status": 200,
+          "note": "Same seller set as jiohotstar.com, which is consistent with the 2025 JioHotstar rebrand."
+        }
+      ],
+      "sellers_found": [
+        "google.com pub-4874685623693608 DIRECT",
+        "google.com pub-1184432201279164 DIRECT",
+        "rubiconproject.com 21766 DIRECT and 21768 DIRECT",
+        "indexexchange.com 195834 DIRECT",
+        "pubmatic.com 159855 RESELLER",
+        "appnexus.com 3153 RESELLER",
+        "openx.com multiple RESELLER entries"
+      ],
+      "verdict": "verified_programmatic",
+      "conclusion": "The JioHotstar app is genuinely sold programmatically with direct SSP relationships and Google demand. The inventory exists; the row's structure is what fails.",
+      "row_errors": [
+        "Platform says Mobile OTT and environment says App, OTT, mixing device (mobile) with channel (app, OTT) in two columns that should hold different facts.",
+        "Row 2 repeats JioHotstar for CTV with a second reach figure, so the two rows add to 460.4M. A planner who filters to JioHotstar sees almost half a billion reach for one publisher and has no way to know the overlap.",
+        "Floor differs by surface (218 mobile versus 260 CTV) with no deal or package identifier to attach either price to.",
+        "The same app-ads.txt covers the app surface; no source distinguishes which deals cover mobile versus CTV."
+      ]
+    },
+    {
+      "row": 3,
+      "site_or_app": "facebook.com",
+      "claim": "Web display inventory, English, 315M reach, floor INR 80 CPM, sold as a curated DV360 deal",
+      "sources": [
+        {
+          "type": "ads.txt",
+          "url": "https://facebook.com/ads.txt",
+          "http_status": 200,
+          "file": "evidence/ads_facebook.txt",
+          "verbatim": "Facebook inventory can only be purchased from Facebook advertising systems, and cannot be purchased programmatically through open exchanges. Therefore there are no authorized sellers or resellers listed in this facebook.com/ads.txt file."
+        }
+      ],
+      "verdict": "contradicted",
+      "conclusion": "Facebook states in its own authorized seller file that its inventory cannot be bought programmatically through open exchanges. A 315M-reach open display line at an INR 80 floor is therefore not deliverable as described, regardless of the number being plausible as a platform reach figure.",
+      "row_errors": [
+        "Not sellable through the open programmatic path this console implies.",
+        "Reach is a platform figure, not addressable open-auction reach.",
+        "A walled garden cannot be compared on the same CPM ladder as SSP-sold inventory."
+      ]
+    },
+    {
+      "row": 4,
+      "site_or_app": "whatsapp.com",
+      "claim": "Web display inventory, English, 45M reach, floor INR 150 CPM",
+      "sources": [
+        {
+          "type": "ads.txt",
+          "url": "https://www.whatsapp.com/ads.txt",
+          "http_status": 404,
+          "file": "evidence/ads_whatsapp_404.html",
+          "note": "Returns a Meta HTML error page, not an authorized seller list."
+        }
+      ],
+      "verdict": "contradicted",
+      "conclusion": "There is no authorized seller file for whatsapp.com, and WhatsApp has no open web display ad surface sold through exchanges. The row cannot represent buyable inventory.",
+      "row_errors": [
+        "No publisher-side authorized seller evidence exists at all.",
+        "Web display is the wrong surface for WhatsApp inventory.",
+        "Floor and reach are unattributable to any seller."
+      ]
+    },
+    {
+      "row": 5,
+      "site_or_app": "Netflix",
+      "claim": "CTV video inventory, Hindi and English, 30M reach, floor INR 650 CPM",
+      "sources": [
+        {
+          "type": "ads.txt",
+          "url": "https://www.netflix.com/ads.txt",
+          "http_status": 200,
+          "file": "evidence/ads_netflix.txt",
+          "verbatim": "netflix.com, 1, DIRECT"
+        }
+      ],
+      "sellers_found": ["netflix.com, 1, DIRECT"],
+      "verdict": "contradicted",
+      "conclusion": "Netflix authorizes only itself as a seller. There is no SSP or reseller entry, so Netflix CTV cannot be activated as open DV360 inventory. Its ad tier is sold through Netflix's own buying paths.",
+      "row_errors": [
+        "Only a DIRECT self-entry, no exchange or reseller path.",
+        "650 CPM is roughly 2.5x the next highest floor with no deal context.",
+        "Hindi and English labels on a subscription service describe content language, not audience targeting."
+      ]
+    }
+  ],
+  "summary": {
+    "rows_checked": 6,
+    "verified_programmatic": 3,
+    "contradicted": 3,
+    "note": "Three of the three rows chosen for positive verification held up on the programmatic question; three additional rows were checked because their claims were cheap to falsify and each failed."
+  }
+}

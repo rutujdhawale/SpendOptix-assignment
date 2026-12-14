@@ -1,0 +1,14 @@
+publisher,metric,bucket,value,unit
+tv9hindi.com,reach,total,18,M
+tv9hindi.com,gender,Male,62,%
+tv9hindi.com,gender,Female,38,%
+tv9hindi.com,age,18-24,18,%
+tv9hindi.com,age,25-34,26,%
+tv9hindi.com,age,35-44,24,%
+tv9hindi.com,age,45-54,14,%
+tv9hindi.com,age,55+,18,%
+tv9hindi.com,income,Premium (100000+),4,%
+tv9hindi.com,income,Upper-Middle (60000-99999),12,%
+tv9hindi.com,income,Middle (30000-59999),27,%
+tv9hindi.com,income,Lower-Middle (15000-29999),33,%
+tv9hindi.com,income,Value (under 15000),25,%

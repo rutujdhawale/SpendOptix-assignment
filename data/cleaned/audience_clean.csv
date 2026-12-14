@@ -1,0 +1,14 @@
+publisher,metric,bucket,value,unit,group_sum,status
+tv9hindi.com,reach,total,18,M,,
+tv9hindi.com,gender,Male,62,%,100.0,ok
+tv9hindi.com,gender,Female,38,%,100.0,ok
+tv9hindi.com,age,18-24,18,%,100.0,ok
+tv9hindi.com,age,25-34,26,%,100.0,ok
+tv9hindi.com,age,35-44,24,%,100.0,ok
+tv9hindi.com,age,45-54,14,%,100.0,ok
+tv9hindi.com,age,55+,18,%,100.0,ok
+tv9hindi.com,income,Premium (100000+),4,%,101.0,fails_100_check
+tv9hindi.com,income,Upper-Middle (60000-99999),12,%,101.0,fails_100_check
+tv9hindi.com,income,Middle (30000-59999),27,%,101.0,fails_100_check
+tv9hindi.com,income,Lower-Middle (15000-29999),33,%,101.0,fails_100_check
+tv9hindi.com,income,Value (under 15000),25,%,101.0,fails_100_check

@@ -1,0 +1,12 @@
+entity_id,canonical_name,rows,row_count,reach_max_m,reach_sum_m,verification,vertical
+jiohotstar,JioHotstar,1; 2,2,330.0,460.4,verified,streaming
+facebook,facebook.com,3,1,315.0,315.0,rejected,social
+whatsapp,whatsapp.com,4,1,45.0,45.0,rejected,social
+netflix,Netflix,5,1,30.0,30.0,rejected,streaming
+dainik-bhaskar,Dainik Bhaskar,6; 7,2,31.5,54.0,verified,news
+zee-news,Zee News,8,1,9.0,9.0,unverified,news
+ndtv,NDTV,9; 10; 11,3,45.0,75.2,verified,news
+way2news,Way2News,12; 13,2,13.5,23.5,unverified,news
+dailyhunt,Dailyhunt,14,1,13.5,13.5,unverified,aggregator
+roblox,Roblox,15,1,7.2,7.2,unverified,gaming
+sarkariresult,sarkariresult.com,16,1,27.0,27.0,unverified,utility

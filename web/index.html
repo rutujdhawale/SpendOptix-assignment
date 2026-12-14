@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>SpendOptix — Planner Trust Console</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<div class="app-shell">
+  <aside class="sidebar">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+          <path d="m9 12 2 2 4-4"/>
+        </svg>
+      </span>
+      <div>
+        <h1>SpendOptix</h1>
+        <p class="brand-sub">Planner Trust Console</p>
+      </div>
+    </div>
+
+    <div class="nav-label">Analytics</div>
+    <nav class="tabs" id="tabs" aria-label="Sections">
+      <button class="tab active" data-tab="overview">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="9" rx="1"/><rect x="14" y="3" width="7" height="5" rx="1"/><rect x="14" y="12" width="7" height="9" rx="1"/><rect x="3" y="16" width="7" height="5" rx="1"/></svg>
+        <span>Overview</span>
+      </button>
+      <button class="tab" data-tab="inventory">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18"/><path d="M3 12h18"/><path d="M3 18h18"/></svg>
+        <span>Inventory</span>
+        <span class="nav-badge" id="nav-badge-inventory">16</span>
+      </button>
+      <button class="tab" data-tab="issues">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+        <span>Issues</span>
+        <span class="nav-badge nav-badge-alert" id="nav-badge-issues">47</span>
+      </button>
+      <button class="tab" data-tab="planner">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3"/></svg>
+        <span>Planner brief</span>
+      </button>
+      <button class="tab" data-tab="verification">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 12l2 2 4-4"/><path d="M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0z"/></svg>
+        <span>Verification</span>
+        <span class="nav-badge" id="nav-badge-verification">5/16</span>
+      </button>
+      <button class="tab" data-tab="audience">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+        <span>Audience</span>
+      </button>
+    </nav>
+
+    <div class="sidebar-foot">
+      <button type="button" class="guide-btn" id="open-methodology">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+        Audit Methodology
+      </button>
+      <div class="sidebar-meta">
+        <span id="as-of" class="pill pill-meta"></span>
+      </div>
+    </div>
+  </aside>
+
+  <div class="workspace">
+    <header class="topbar">
+      <div class="topbar-title">
+        <h2 id="page-title">Executive Overview</h2>
+        <p id="page-subtitle">Audit health, reach inflation &amp; trust distribution</p>
+      </div>
+      <div class="topbar-meta">
+        <span class="pill pill-alert" id="issue-pill"></span>
+      </div>
+    </header>
+
+    <main>
+      <!-- OVERVIEW -->
+      <section class="panel active" id="panel-overview">
+        <div class="kpis" id="kpis"></div>
+
+        <div class="bento-grid">
+          <div class="chart-card">
+            <div class="chart-head">
+              <div>
+                <h3>Seller Verification</h3>
+                <p class="muted">Authorized ads.txt / app-ads.txt status</p>
+              </div>
+            </div>
+            <div class="chart-box">
+              <canvas id="chart-verification"></canvas>
+              <p class="chart-fallback muted" hidden>Chart unavailable offline.</p>
+            </div>
+          </div>
+
+          <div class="chart-card">
+            <div class="chart-head">
+              <div>
+                <h3>Reach Inflation Check</h3>
+                <p class="muted">Naive row sum vs unique publisher max</p>
+              </div>
+            </div>
+            <div class="chart-box">
+              <canvas id="chart-reach"></canvas>
+              <p class="chart-fallback muted" hidden>Chart unavailable offline.</p>
+            </div>
+          </div>
+
+          <div class="chart-card">
+            <div class="chart-head">
+              <div>
+                <h3>Issue Severity Mix</h3>
+                <p class="muted">47 defects across rows &amp; dataset</p>
+              </div>
+            </div>
+            <div class="chart-box">
+              <canvas id="chart-severity"></canvas>
+              <p class="chart-fallback muted" hidden>Chart unavailable offline.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="chart-card chart-card-wide">
+          <div class="chart-head">
+            <div>
+              <h3>Publisher Trust Landscape</h3>
+              <p class="muted">Trust score (0–100) by row, colored by verification: green = verified, blue = unverified, orange = trust &lt; 50, red = contradicted</p>
+            </div>
+          </div>
+          <div class="chart-box chart-box-wide">
+            <canvas id="chart-trust"></canvas>
+            <p class="chart-fallback muted" hidden>Chart unavailable offline.</p>
+          </div>
+        </div>
+
+        <div class="section-divider">
+          <h3>Top five issues, ranked by planner harm</h3>
+          <p class="muted">Highest-impact data defects distorting media plans and buying decisions</p>
+        </div>
+        <div id="findings" class="findings findings-grid"></div>
+      </section>
+
+      <!-- INVENTORY -->
+      <section class="panel" id="panel-inventory">
+        <div class="quick-bar">
+          <span class="quick-label">Quick view:</span>
+          <button type="button" class="q-pill active" data-quick-filter="all">All 16</button>
+          <button type="button" class="q-pill" data-quick-filter="verified">Verified</button>
+          <button type="button" class="q-pill" data-quick-filter="rejected">Contradicted</button>
+          <button type="button" class="q-pill" data-quick-filter="unverified">Unverified</button>
+          <button type="button" class="q-pill" data-quick-filter="clean">Trust 70+</button>
+          <button type="button" class="q-pill" data-quick-filter="low-floor">Floor &le; &#8377;100</button>
+        </div>
+
+        <div class="section-head">
+          <div class="filters filters-full">
+            <input type="search" id="f-search" placeholder="Search publisher..." aria-label="Search publisher" />
+            <select id="f-channel" aria-label="Channel"><option value="">All channels</option></select>
+            <select id="f-language" aria-label="Language"><option value="">All languages</option></select>
+            <select id="f-verification" aria-label="Verification">
+              <option value="">Any verification</option>
+              <option value="verified">Verified</option>
+              <option value="unverified">Unverified</option>
+              <option value="rejected">Contradicted</option>
+            </select>
+            <label class="range">Floor max <strong>INR <span id="f-floor-value">650</span></strong>
+              <input type="range" id="f-floor" min="50" max="650" step="10" value="650" />
+            </label>
+            <label class="check"><input type="checkbox" id="f-clean" /> Trust 70+</label>
+          </div>
+        </div>
+
+        <p class="count-bar" id="inventory-count"></p>
+        <div class="table-wrap">
+          <table class="grid" id="inventory-table">
+            <thead>
+              <tr>
+                <th class="num">#</th>
+                <th>Publisher</th>
+                <th>Channel</th>
+                <th>Device</th>
+                <th>Format</th>
+                <th class="num">Reach M</th>
+                <th class="num">Floor INR</th>
+                <th>Language as exported</th>
+                <th class="num">Trust</th>
+                <th>Verification</th>
+                <th>Issues</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+
+        <div class="drawer-backdrop" id="drawer-backdrop"></div>
+        <div class="drawer" id="drawer" hidden>
+          <div class="drawer-head">
+            <h3 id="drawer-title"></h3>
+            <button id="drawer-close" class="ghost" aria-label="Close detail">Close &times;</button>
+          </div>
+          <div id="drawer-body"></div>
+        </div>
+      </section>
+
+      <!-- ISSUES -->
+      <section class="panel" id="panel-issues">
+        <div class="section-head">
+          <div>
+            <h3>All recorded defects</h3>
+            <p class="muted">Row issues are attached to the row that carries them. Dataset issues affect the whole export.</p>
+          </div>
+          <div class="filters">
+            <select id="i-severity" aria-label="Severity">
+              <option value="">All severities</option>
+              <option value="critical">Critical</option>
+              <option value="high">High</option>
+              <option value="medium">Medium</option>
+              <option value="low">Low</option>
+            </select>
+            <select id="i-scope" aria-label="Scope">
+              <option value="">All scopes</option>
+              <option value="row">Row</option>
+              <option value="dataset">Dataset</option>
+            </select>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table class="grid" id="issues-table">
+            <thead>
+              <tr>
+                <th>ID</th>
+                <th>Severity</th>
+                <th>Scope</th>
+                <th>Code</th>
+                <th>Issue</th>
+                <th>Why it hurts a planner</th>
+                <th>Fix</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- PLANNER -->
+      <section class="panel" id="panel-planner">
+        <div class="brief-head">
+          <div class="brief-kicker">Active Planning Query</div>
+          <p class="query" id="query-text"></p>
+          <div class="chips" id="query-chips"></div>
+        </div>
+        <div class="split">
+          <div class="col">
+            <h3>What matches, in order</h3>
+            <div id="planner-results" class="results"></div>
+            <h3 class="spaced">Flagged: high score, low trust</h3>
+            <p class="muted" style="margin-bottom:10px">These rows look like good fits on the query but fail verification or carry too many data defects to quote.</p>
+            <div id="planner-flagged" class="results"></div>
+          </div>
+          <aside class="col side">
+            <h3>Constraint coverage</h3>
+            <div id="coverage" class="coverage"></div>
+            <h3 class="spaced">Hidden by bad labels</h3>
+            <div id="hidden-label" class="note note-warn"></div>
+            <h3 class="spaced">What the console still needs</h3>
+            <ul class="requirements" id="requirements"></ul>
+          </aside>
+        </div>
+      </section>
+
+      <!-- VERIFICATION -->
+      <section class="panel" id="panel-verification">
+        <div class="section-head">
+          <div>
+            <h3>Public source verification</h3>
+            <p class="muted">Authorized seller files were fetched directly and saved verbatim under <code>evidence/</code>. Collected 13 Dec 2026.</p>
+          </div>
+          <div class="filters">
+            <select id="v-verdict" aria-label="Verdict">
+              <option value="">All rows checked</option>
+              <option value="verified_programmatic">Verified programmatic</option>
+              <option value="contradicted">Contradicted</option>
+            </select>
+          </div>
+        </div>
+        <div id="verification-cards" class="verification"></div>
+      </section>
+
+      <!-- AUDIENCE -->
+      <section class="panel" id="panel-audience">
+        <div class="section-head">
+          <div>
+            <h3>Audience split, tv9hindi.com</h3>
+            <p class="muted">18M reach, the only audience data in the export, and the publisher is not on sale.</p>
+          </div>
+        </div>
+        <div class="audience-grid" id="audience-grid"></div>
+        <div class="callout" id="audience-callout"></div>
+      </section>
+    </main>
+
+    <footer class="foot">
+      <div>
+        <strong>Assumptions.</strong> Currency is INR and floor is a gross CPM, as the column name implies. Reach is treated as people, not households. Language corrections rely on the publisher's own brand and site. Entity linking uses name matching only.
+      </div>
+      <div>
+        <strong>Sources.</strong> Seller claims come from publisher authorized seller files read on 13 December 2026 and saved verbatim under <code>evidence/</code>. Every number is computed by <code>scripts/clean_data.py</code> from the raw files.
+      </div>
+    </footer>
+  </div>
+</div>
+
+<!-- Methodology Modal -->
+<div class="modal-backdrop" id="methodology-modal" hidden>
+  <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="methodology-title">
+    <div class="drawer-head">
+      <h3 id="methodology-title">Audit Methodology &amp; Dataset Shape</h3>
+      <button type="button" id="close-methodology" class="ghost">Close &times;</button>
+    </div>
+    <div class="note">
+      <p>Every number here is computed from <code>data/raw/inventory_raw.csv</code> by <code>scripts/clean_data.py</code>. Raw rows are preserved and never edited.</p>
+      <p>Trust score starts at 100 and loses points per issue on that row: critical 30, high 20, medium 10, low 5. Rows below 50 are treated as unusable until a seller confirms them.</p>
+      <p>Verification means a public authorized seller file was read, saved under <code>evidence/</code>, and matched to the row. Unverified is not the same as wrong.</p>
+    </div>
+    <h4 style="margin: 14px 0 8px; font-size: 13px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--ink-3);">Dataset shape</h4>
+    <ul class="facts" id="shape-facts"></ul>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js"></script>
+<script src="data/dataset.js"></script>
+<script src="data/verification.js"></script>
+<script src="app.js"></script>
+<script src="charts.js"></script>
+</body>
+</html>

@@ -1,0 +1,1968 @@
+{
+ "as_of": "2026-12-13",
+ "kpis": {
+  "rows": 16,
+  "entities": 11,
+  "duplicate_rows": 5,
+  "reach_row_sum_m": 1059.8,
+  "reach_entity_max_m": 866.7,
+  "reach_overstatement_m": 193.1,
+  "floor_under_100": 12,
+  "flat_floor_rows": 9,
+  "verified_rows": 5,
+  "unverified_rows": 8,
+  "rejected_rows": 3,
+  "average_trust": 68.4,
+  "issue_count": 47,
+  "severity": {
+   "critical": 4,
+   "high": 20,
+   "medium": 14,
+   "low": 9
+  }
+ },
+ "query": {
+  "text": "Hindi news, mobile, Uttar Pradesh, women 25-34, floor under INR 100",
+  "language": "Hindi",
+  "vertical": "news",
+  "device": "Mobile",
+  "geo": "Uttar Pradesh",
+  "gender": "Female",
+  "age": "25-34",
+  "floor_max": 100
+ },
+ "coverage": {
+  "language": true,
+  "mobile": true,
+  "news": true,
+  "floor": true,
+  "geo": false,
+  "gender_age": false
+ },
+ "inventory": [
+  {
+   "row": 1,
+   "site_or_app": "JioHotstar",
+   "canonical_name": "JioHotstar",
+   "entity_id": "jiohotstar",
+   "vertical": "streaming",
+   "channel": "App",
+   "device": "Mobile",
+   "platform_raw": "Mobile OTT",
+   "environment_raw": "App, OTT",
+   "media_type": "Video",
+   "reach_m": 330.0,
+   "floor_cpm_inr": 218.0,
+   "languages": [
+    "Hindi",
+    "English"
+   ],
+   "language_raw": "Hindi, English",
+   "language_corrected": false,
+   "issue_codes": [
+    "REACH-SHARED-ACROSS-ROWS",
+    "TAXONOMY-MIXED"
+   ],
+   "issue_count": 2,
+   "trust_score": 60,
+   "verification": "verified",
+   "verification_note": "app-ads.txt (jiohotstar.com) lists Google, Rubicon, Index Exchange, PubMatic, OpenX sellers",
+   "fix_notes": "Report one de-duplicated reach per publisher and expose the surface split separately. Split into channel and device with one controlled value each."
+  },
+  {
+   "row": 2,
+   "site_or_app": "JioHotstar",
+   "canonical_name": "JioHotstar",
+   "entity_id": "jiohotstar",
+   "vertical": "streaming",
+   "channel": "CTV",
+   "device": "Connected TV",
+   "platform_raw": "CTV",
+   "environment_raw": "CTV",
+   "media_type": "Video",
+   "reach_m": 130.4,
+   "floor_cpm_inr": 260.0,
+   "languages": [
+    "Hindi",
+    "English"
+   ],
+   "language_raw": "Hindi, English",
+   "language_corrected": false,
+   "issue_codes": [
+    "REACH-SHARED-ACROSS-ROWS"
+   ],
+   "issue_count": 1,
+   "trust_score": 80,
+   "verification": "verified",
+   "verification_note": "app-ads.txt (jiohotstar.com) lists Google, Rubicon, Index Exchange, PubMatic, OpenX sellers",
+   "fix_notes": "Report one de-duplicated reach per publisher and expose the surface split separately."
+  },
+  {
+   "row": 3,
+   "site_or_app": "facebook.com",
+   "canonical_name": "facebook.com",
+   "entity_id": "facebook",
+   "vertical": "social",
+   "channel": "Web",
+   "device": "Mixed",
+   "platform_raw": "Web",
+   "environment_raw": "Web/mWeb",
+   "media_type": "Display",
+   "reach_m": 315.0,
+   "floor_cpm_inr": 80.0,
+   "languages": [
+    "English"
+   ],
+   "language_raw": "English",
+   "language_corrected": false,
+   "issue_codes": [
+    "WALLED-GARDEN",
+    "DEVICE-BLENDED"
+   ],
+   "issue_count": 2,
+   "trust_score": 60,
+   "verification": "rejected",
+   "verification_note": "facebook.com/ads.txt states its inventory cannot be bought through open exchanges",
+   "fix_notes": "Move the row to a platform-only buying path or remove it from the open-inventory console. Publish separate web and mWeb reach and floors, or mark mobile share explicitly."
+  },
+  {
+   "row": 4,
+   "site_or_app": "whatsapp.com",
+   "canonical_name": "whatsapp.com",
+   "entity_id": "whatsapp",
+   "vertical": "social",
+   "channel": "Web",
+   "device": "Mixed",
+   "platform_raw": "Web",
+   "environment_raw": "Web/mWeb",
+   "media_type": "Display",
+   "reach_m": 45.0,
+   "floor_cpm_inr": 150.0,
+   "languages": [
+    "English"
+   ],
+   "language_raw": "English",
+   "language_corrected": false,
+   "issue_codes": [
+    "WALLED-GARDEN",
+    "DEVICE-BLENDED"
+   ],
+   "issue_count": 2,
+   "trust_score": 60,
+   "verification": "rejected",
+   "verification_note": "no ads.txt (HTTP 404); no open web display surface",
+   "fix_notes": "Move the row to a platform-only buying path or remove it from the open-inventory console. Publish separate web and mWeb reach and floors, or mark mobile share explicitly."
+  },
+  {
+   "row": 5,
+   "site_or_app": "Netflix",
+   "canonical_name": "Netflix",
+   "entity_id": "netflix",
+   "vertical": "streaming",
+   "channel": "CTV",
+   "device": "Connected TV",
+   "platform_raw": "CTV",
+   "environment_raw": "CTV",
+   "media_type": "Video",
+   "reach_m": 30.0,
+   "floor_cpm_inr": 650.0,
+   "languages": [
+    "Hindi",
+    "English"
+   ],
+   "language_raw": "Hindi, English",
+   "language_corrected": false,
+   "issue_codes": [
+    "WALLED-GARDEN"
+   ],
+   "issue_count": 1,
+   "trust_score": 70,
+   "verification": "rejected",
+   "verification_note": "netflix.com/ads.txt contains only 'netflix.com, 1, DIRECT', no SSP or reseller",
+   "fix_notes": "Move the row to a platform-only buying path or remove it from the open-inventory console."
+  },
+  {
+   "row": 6,
+   "site_or_app": "bhaskar.com",
+   "canonical_name": "Dainik Bhaskar",
+   "entity_id": "dainik-bhaskar",
+   "vertical": "news",
+   "channel": "Web",
+   "device": "Mixed",
+   "platform_raw": "Web",
+   "environment_raw": "Web/mWeb",
+   "media_type": "Display",
+   "reach_m": 31.5,
+   "floor_cpm_inr": 60.0,
+   "languages": [
+    "Hindi"
+   ],
+   "language_raw": "Marathi",
+   "language_corrected": true,
+   "issue_codes": [
+    "REACH-SHARED-ACROSS-ROWS",
+    "LANG-CONFLICT",
+    "DEVICE-BLENDED",
+    "FLOOR-PLACEHOLDER"
+   ],
+   "issue_count": 4,
+   "trust_score": 45,
+   "verification": "verified",
+   "verification_note": "ads.txt (bhaskar.com) lists Google, Rubicon, AppNexus, PubMatic, Index Exchange, Teads, OpenX",
+   "fix_notes": "Report one de-duplicated reach per publisher and expose the surface split separately. Set language to Hindi (or Hindi plus the other editions actually sold) and re-check the floor for the Hindi audience. Publish separate web and mWeb reach and floors, or mark mobile share explicitly. Confirm the floor per row with the seller and record who confirmed it and when."
+  },
+  {
+   "row": 7,
+   "site_or_app": "Dainik Bhaskar",
+   "canonical_name": "Dainik Bhaskar",
+   "entity_id": "dainik-bhaskar",
+   "vertical": "news",
+   "channel": "App",
+   "device": "Mobile",
+   "platform_raw": "App",
+   "environment_raw": "App",
+   "media_type": "Display",
+   "reach_m": 22.5,
+   "floor_cpm_inr": 60.0,
+   "languages": [
+    "Hindi"
+   ],
+   "language_raw": "Hindi",
+   "language_corrected": false,
+   "issue_codes": [
+    "REACH-SHARED-ACROSS-ROWS",
+    "FLOOR-PLACEHOLDER"
+   ],
+   "issue_count": 2,
+   "trust_score": 75,
+   "verification": "unverified",
+   "verification_note": "app surface not covered by the seller file collected for the web property",
+   "fix_notes": "Report one de-duplicated reach per publisher and expose the surface split separately. Confirm the floor per row with the seller and record who confirmed it and when."
+  },
+  {
+   "row": 8,
+   "site_or_app": "Zee News",
+   "canonical_name": "Zee News",
+   "entity_id": "zee-news",
+   "vertical": "news",
+   "channel": "App",
+   "device": "Mobile",
+   "platform_raw": "App",
+   "environment_raw": "App",
+   "media_type": "Display",
+   "reach_m": 9.0,
+   "floor_cpm_inr": 60.0,
+   "languages": [
+    "Hindi"
+   ],
+   "language_raw": "Punjabi",
+   "language_corrected": true,
+   "issue_codes": [
+    "LANG-UNVERIFIED",
+    "FLOOR-PLACEHOLDER"
+   ],
+   "issue_count": 2,
+   "trust_score": 75,
+   "verification": "unverified",
+   "verification_note": "no seller file collected for this row",
+   "fix_notes": "Confirm the sold property (Zee News Hindi app versus a Punjabi channel) and correct the label before the row is quoted. Confirm the floor per row with the seller and record who confirmed it and when."
+  },
+  {
+   "row": 9,
+   "site_or_app": "ndtv.com",
+   "canonical_name": "NDTV",
+   "entity_id": "ndtv",
+   "vertical": "news",
+   "channel": "Web",
+   "device": "Mixed",
+   "platform_raw": "Web",
+   "environment_raw": "Web/mWeb",
+   "media_type": "Display",
+   "reach_m": 45.0,
+   "floor_cpm_inr": 80.0,
+   "languages": [
+    "English"
+   ],
+   "language_raw": "English",
+   "language_corrected": false,
+   "issue_codes": [
+    "REACH-SHARED-ACROSS-ROWS",
+    "DEVICE-BLENDED"
+   ],
+   "issue_count": 2,
+   "trust_score": 70,
+   "verification": "verified",
+   "verification_note": "ads.txt (ndtv.com) lists Google AdX publisher IDs and multiple open-exchange SSPs",
+   "fix_notes": "Report one de-duplicated reach per publisher and expose the surface split separately. Publish separate web and mWeb reach and floors, or mark mobile share explicitly."
+  },
+  {
+   "row": 10,
+   "site_or_app": "ndtv.in",
+   "canonical_name": "NDTV",
+   "entity_id": "ndtv",
+   "vertical": "news",
+   "channel": "Web",
+   "device": "Mixed",
+   "platform_raw": "Web",
+   "environment_raw": "Web/mWeb",
+   "media_type": "Display",
+   "reach_m": 18.0,
+   "floor_cpm_inr": 60.0,
+   "languages": [
+    "English"
+   ],
+   "language_raw": "English",
+   "language_corrected": false,
+   "issue_codes": [
+    "REACH-SHARED-ACROSS-ROWS",
+    "DEVICE-BLENDED",
+    "FLOOR-PLACEHOLDER"
+   ],
+   "issue_count": 3,
+   "trust_score": 65,
+   "verification": "verified",
+   "verification_note": "ads.txt (ndtv.com) lists Google AdX publisher IDs and multiple open-exchange SSPs",
+   "fix_notes": "Report one de-duplicated reach per publisher and expose the surface split separately. Publish separate web and mWeb reach and floors, or mark mobile share explicitly. Confirm the floor per row with the seller and record who confirmed it and when."
+  },
+  {
+   "row": 11,
+   "site_or_app": "NDTV",
+   "canonical_name": "NDTV",
+   "entity_id": "ndtv",
+   "vertical": "news",
+   "channel": "App",
+   "device": "Mobile",
+   "platform_raw": "App",
+   "environment_raw": "App",
+   "media_type": "Display",
+   "reach_m": 12.2,
+   "floor_cpm_inr": 80.0,
+   "languages": [
+    "English",
+    "Hindi"
+   ],
+   "language_raw": "English, Hindi",
+   "language_corrected": false,
+   "issue_codes": [
+    "REACH-SHARED-ACROSS-ROWS"
+   ],
+   "issue_count": 1,
+   "trust_score": 80,
+   "verification": "unverified",
+   "verification_note": "app surface not covered by the seller file collected for the web property",
+   "fix_notes": "Report one de-duplicated reach per publisher and expose the surface split separately."
+  },
+  {
+   "row": 12,
+   "site_or_app": "Way2News",
+   "canonical_name": "Way2News",
+   "entity_id": "way2news",
+   "vertical": "news",
+   "channel": "App",
+   "device": "Mobile",
+   "platform_raw": "App",
+   "environment_raw": "App",
+   "media_type": "Display",
+   "reach_m": 13.5,
+   "floor_cpm_inr": 60.0,
+   "languages": [
+    "Telugu"
+   ],
+   "language_raw": "Telugu",
+   "language_corrected": false,
+   "issue_codes": [
+    "REACH-SHARED-ACROSS-ROWS",
+    "FLOOR-PLACEHOLDER",
+    "MEDIA-INCONSISTENT"
+   ],
+   "issue_count": 3,
+   "trust_score": 65,
+   "verification": "unverified",
+   "verification_note": "no seller file collected for this row",
+   "fix_notes": "Report one de-duplicated reach per publisher and expose the surface split separately. Confirm the floor per row with the seller and record who confirmed it and when. State which surface sells which format and keep one format per row."
+  },
+  {
+   "row": 13,
+   "site_or_app": "Way2News - Short News App",
+   "canonical_name": "Way2News",
+   "entity_id": "way2news",
+   "vertical": "news",
+   "channel": "App",
+   "device": "Mobile",
+   "platform_raw": "Mobile OTT",
+   "environment_raw": "App, OTT",
+   "media_type": "Video",
+   "reach_m": 10.0,
+   "floor_cpm_inr": 60.0,
+   "languages": [
+    "Telugu",
+    "Tamil",
+    "Hindi"
+   ],
+   "language_raw": "Telugu, Tamil, + Hindi",
+   "language_corrected": false,
+   "issue_codes": [
+    "REACH-SHARED-ACROSS-ROWS",
+    "LANG-FORMAT",
+    "TAXONOMY-MIXED",
+    "FLOOR-PLACEHOLDER",
+    "MEDIA-INCONSISTENT"
+   ],
+   "issue_count": 5,
+   "trust_score": 35,
+   "verification": "unverified",
+   "verification_note": "no seller file collected for this row",
+   "fix_notes": "Report one de-duplicated reach per publisher and expose the surface split separately. Store one language per field or a clean comma-separated list with no free text. Split into channel and device with one controlled value each. Confirm the floor per row with the seller and record who confirmed it and when. State which surface sells which format and keep one format per row."
+  },
+  {
+   "row": 14,
+   "site_or_app": "dailyhunt.in",
+   "canonical_name": "Dailyhunt",
+   "entity_id": "dailyhunt",
+   "vertical": "aggregator",
+   "channel": "Web",
+   "device": "Mixed",
+   "platform_raw": "Web",
+   "environment_raw": "Web/mWeb",
+   "media_type": "Display",
+   "reach_m": 13.5,
+   "floor_cpm_inr": 60.0,
+   "languages": [],
+   "language_raw": "Multilingual",
+   "language_corrected": false,
+   "issue_codes": [
+    "LANG-NONACTIONABLE",
+    "DEVICE-BLENDED",
+    "FLOOR-PLACEHOLDER"
+   ],
+   "issue_count": 3,
+   "trust_score": 75,
+   "verification": "unverified",
+   "verification_note": "no seller file collected for this row",
+   "fix_notes": "List the top languages with their share of reach. Publish separate web and mWeb reach and floors, or mark mobile share explicitly. Confirm the floor per row with the seller and record who confirmed it and when."
+  },
+  {
+   "row": 15,
+   "site_or_app": "Roblox",
+   "canonical_name": "Roblox",
+   "entity_id": "roblox",
+   "vertical": "gaming",
+   "channel": "App",
+   "device": "Mobile",
+   "platform_raw": "App",
+   "environment_raw": "App",
+   "media_type": "Display",
+   "reach_m": 7.2,
+   "floor_cpm_inr": 60.0,
+   "languages": [
+    "English"
+   ],
+   "language_raw": "English",
+   "language_corrected": false,
+   "issue_codes": [
+    "FLOOR-PLACEHOLDER"
+   ],
+   "issue_count": 1,
+   "trust_score": 95,
+   "verification": "unverified",
+   "verification_note": "no seller file collected for this row",
+   "fix_notes": "Confirm the floor per row with the seller and record who confirmed it and when."
+  },
+  {
+   "row": 16,
+   "site_or_app": "sarkariresult.com",
+   "canonical_name": "sarkariresult.com",
+   "entity_id": "sarkariresult",
+   "vertical": "utility",
+   "channel": "Web",
+   "device": "Mixed",
+   "platform_raw": "Web",
+   "environment_raw": "Web/mWeb",
+   "media_type": "Display",
+   "reach_m": 27.0,
+   "floor_cpm_inr": 60.0,
+   "languages": [
+    "Hindi"
+   ],
+   "language_raw": "Hindi",
+   "language_corrected": false,
+   "issue_codes": [
+    "DEVICE-BLENDED",
+    "FLOOR-PLACEHOLDER"
+   ],
+   "issue_count": 2,
+   "trust_score": 85,
+   "verification": "unverified",
+   "verification_note": "no seller file collected for this row",
+   "fix_notes": "Publish separate web and mWeb reach and floors, or mark mobile share explicitly. Confirm the floor per row with the seller and record who confirmed it and when."
+  }
+ ],
+ "issues": [
+  {
+   "scope": "dataset",
+   "row": "",
+   "entity_id": "",
+   "code": "REACH-DOUBLE-COUNT",
+   "severity": "critical",
+   "title": "Total reach is a sum of overlapping rows",
+   "detail": "The 16 rows add to 1059.8M reach, but there are only 11 publishers and 5 rows repeat a publisher already listed. Taking the largest surface per publisher gives 866.7M, a difference of 193.1M.",
+   "planner_impact": "Any shortlist that includes two rows of one publisher overstates unique audience. Frequency and budget split inherit the error.",
+   "fix": "Publish a de-duplicated reach per publisher, keep surface reach as a child figure, and show the overlap note in the console.",
+   "evidence": "",
+   "issue_id": "I-001"
+  },
+  {
+   "scope": "dataset",
+   "row": "",
+   "entity_id": "",
+   "code": "REACH-DEFINITION",
+   "severity": "high",
+   "title": "Reach has no definition",
+   "detail": "reach_m carries no period, geography, uniqueness rule or source. Integers and one-decimal values are mixed, which suggests several measurement sources merged without normalisation.",
+   "planner_impact": "Two planners reading the same number mean different things, and nobody can reproduce or defend it to a client.",
+   "fix": "Add reach_period, reach_geo, reach_basis (users or households) and source per row.",
+   "evidence": "",
+   "issue_id": "I-002"
+  },
+  {
+   "scope": "dataset",
+   "row": "",
+   "entity_id": "",
+   "code": "FLOOR-UNIT",
+   "severity": "medium",
+   "title": "Price columns are unlabelled",
+   "detail": "floor_cpm_inr is assumed to be a gross INR CPM. Auction type (open, PMP, preferred), tax basis and deal id are absent.",
+   "planner_impact": "A cheap looking row may be a net price, a different auction type or a different currency basis.",
+   "fix": "Add currency, price basis, auction type and deal id to every row.",
+   "evidence": "",
+   "issue_id": "I-003"
+  },
+  {
+   "scope": "dataset",
+   "row": "",
+   "entity_id": "",
+   "code": "FLOOR-FLAT",
+   "severity": "medium",
+   "title": "Most floors are one repeated value",
+   "detail": "9 of 16 rows sit at exactly INR 60 across different publishers, languages and formats.",
+   "planner_impact": "The price column looks like a placeholder, so floor-based ranking cannot be trusted.",
+   "fix": "Confirm floors with sellers and flag rows that still carry the default.",
+   "evidence": "",
+   "issue_id": "I-004"
+  },
+  {
+   "scope": "dataset",
+   "row": "",
+   "entity_id": "",
+   "code": "TAXONOMY-SPLIT",
+   "severity": "high",
+   "title": "Two taxonomy systems share four columns",
+   "detail": "Three rows use 'Mobile OTT' as a platform and 'App, OTT' as an environment, while ten rows use Web/mWeb. Channel, device and distribution model are being encoded in the same cells.",
+   "planner_impact": "Filters and facets built on these columns cannot be combined, which is exactly what a mobile-only brief needs.",
+   "fix": "Adopt channel, device and distribution model as three separate controlled fields.",
+   "evidence": "",
+   "issue_id": "I-005"
+  },
+  {
+   "scope": "dataset",
+   "row": "",
+   "entity_id": "",
+   "code": "AUDIENCE-ORPHAN",
+   "severity": "high",
+   "title": "The only audience split belongs to a publisher that is not on sale",
+   "detail": "The tv9hindi.com split has no matching inventory row; tv9hindi.com does not appear anywhere in the 16 rows. Conversely 15 of 16 rows have no audience data.",
+   "planner_impact": "The console shows audience richness it cannot deliver, and the one publisher with a split cannot be bought.",
+   "fix": "Join audience to a purchasable entity id and show coverage ('audience available: 1 of 11 publishers').",
+   "evidence": "",
+   "issue_id": "I-006"
+  },
+  {
+   "scope": "dataset",
+   "row": "",
+   "entity_id": "",
+   "code": "AUDIENCE-INCOME-SUM",
+   "severity": "high",
+   "title": "Income buckets sum to 101.0%",
+   "detail": "Premium 4, Upper-Middle 12, Middle 27, Lower-Middle 33 and Value 25 add to 101.0, so at least one bucket is rounded or wrong.",
+   "planner_impact": "Any income index or premium-audience estimate inherits a 1 point error, and the row is visibly not quality checked.",
+   "fix": "Reconcile to 100 with the provider and store the raw counts, not just rounded shares.",
+   "evidence": "",
+   "issue_id": "I-007"
+  },
+  {
+   "scope": "dataset",
+   "row": "",
+   "entity_id": "",
+   "code": "AUDIENCE-NO-GEO",
+   "severity": "high",
+   "title": "Audience split is national only",
+   "detail": "There is no state or city cut, so the UP-specific brief cannot be sized from the data even for tv9hindi.com.",
+   "planner_impact": "A planner cannot tell whether the audience is concentrated in the target state.",
+   "fix": "Add state and top-city cuts, or name the geography each split covers.",
+   "evidence": "",
+   "issue_id": "I-008"
+  },
+  {
+   "scope": "dataset",
+   "row": "",
+   "entity_id": "",
+   "code": "AUDIENCE-NO-JOINT",
+   "severity": "high",
+   "title": "Only marginal distributions are available",
+   "detail": "Gender and age are separate marginals. Women 25-34 can only be produced by multiplying shares and assuming independence, which the data does not justify.",
+   "planner_impact": "The exact cell the brief asks for cannot be measured, only guessed. The mechanical estimate is 1.78M of 18M, with unknown error.",
+   "fix": "Store joint gender by age cells, or at least publish the intersection for the top two age bands.",
+   "evidence": "",
+   "issue_id": "I-009"
+  },
+  {
+   "scope": "dataset",
+   "row": "",
+   "entity_id": "",
+   "code": "AUDIENCE-NO-SOURCE",
+   "severity": "medium",
+   "title": "Audience data has no provenance",
+   "detail": "No panel or provider, sample size, field dates or methodology. Values are single decimals with no confidence interval.",
+   "planner_impact": "The split cannot be defended in a client conversation or compared with a second source.",
+   "fix": "Add provider, method, sample, field period and collected_at fields.",
+   "evidence": "",
+   "issue_id": "I-010"
+  },
+  {
+   "scope": "dataset",
+   "row": "",
+   "entity_id": "",
+   "code": "PROVENANCE",
+   "severity": "high",
+   "title": "Rows have no audit trail",
+   "detail": "No seller id, deal id, publisher domain, source system or updated_at per row, and no owner for corrections.",
+   "planner_impact": "When a floor or language is wrong nobody can trace which feed produced it or who to ask.",
+   "fix": "Add provenance fields and a per-row last_verified_at with the evidence link.",
+   "evidence": "",
+   "issue_id": "I-011"
+  },
+  {
+   "scope": "row",
+   "row": 1,
+   "entity_id": "jiohotstar",
+   "code": "REACH-SHARED-ACROSS-ROWS",
+   "severity": "high",
+   "title": "Reach overlaps with another row for the same publisher",
+   "detail": "This row belongs to JioHotstar, which appears in 2 rows. Its reach is not additive with the others.",
+   "planner_impact": "Adding rows for the same publisher inflates unique audience and understates frequency.",
+   "fix": "Report one de-duplicated reach per publisher and expose the surface split separately.",
+   "evidence": "",
+   "issue_id": "I-012"
+  },
+  {
+   "scope": "row",
+   "row": 1,
+   "entity_id": "jiohotstar",
+   "code": "TAXONOMY-MIXED",
+   "severity": "high",
+   "title": "Platform and environment mix device with channel",
+   "detail": "Platform 'Mobile OTT' and environment 'App, OTT' describe overlapping concepts, so neither column is a clean dimension.",
+   "planner_impact": "Device and channel filters return inconsistent sets, and mobile-only plans cannot be built reliably.",
+   "fix": "Split into channel and device with one controlled value each.",
+   "evidence": "",
+   "issue_id": "I-013"
+  },
+  {
+   "scope": "row",
+   "row": 2,
+   "entity_id": "jiohotstar",
+   "code": "REACH-SHARED-ACROSS-ROWS",
+   "severity": "high",
+   "title": "Reach overlaps with another row for the same publisher",
+   "detail": "This row belongs to JioHotstar, which appears in 2 rows. Its reach is not additive with the others.",
+   "planner_impact": "Adding rows for the same publisher inflates unique audience and understates frequency.",
+   "fix": "Report one de-duplicated reach per publisher and expose the surface split separately.",
+   "evidence": "",
+   "issue_id": "I-014"
+  },
+  {
+   "scope": "row",
+   "row": 3,
+   "entity_id": "facebook",
+   "code": "WALLED-GARDEN",
+   "severity": "critical",
+   "title": "Not buyable through open programmatic",
+   "detail": "facebook.com/ads.txt states its inventory cannot be bought through open exchanges",
+   "planner_impact": "The line cannot be activated as a DV360 deal. A plan that includes it fails after it has been sold to the client.",
+   "fix": "Move the row to a platform-only buying path or remove it from the open-inventory console.",
+   "evidence": "facebook.com/ads.txt states its inventory cannot be bought through open exchanges",
+   "issue_id": "I-015"
+  },
+  {
+   "scope": "row",
+   "row": 3,
+   "entity_id": "facebook",
+   "code": "DEVICE-BLENDED",
+   "severity": "medium",
+   "title": "Desktop and mobile are blended in one row",
+   "detail": "Environment 'Web/mWeb' covers desktop and mobile web together.",
+   "planner_impact": "A mobile-only brief cannot tell how much of this reach is mobile, and bidding across both changes performance.",
+   "fix": "Publish separate web and mWeb reach and floors, or mark mobile share explicitly.",
+   "evidence": "",
+   "issue_id": "I-016"
+  },
+  {
+   "scope": "row",
+   "row": 4,
+   "entity_id": "whatsapp",
+   "code": "WALLED-GARDEN",
+   "severity": "critical",
+   "title": "Not buyable through open programmatic",
+   "detail": "no ads.txt (HTTP 404); no open web display surface",
+   "planner_impact": "The line cannot be activated as a DV360 deal. A plan that includes it fails after it has been sold to the client.",
+   "fix": "Move the row to a platform-only buying path or remove it from the open-inventory console.",
+   "evidence": "no ads.txt (HTTP 404); no open web display surface",
+   "issue_id": "I-017"
+  },
+  {
+   "scope": "row",
+   "row": 4,
+   "entity_id": "whatsapp",
+   "code": "DEVICE-BLENDED",
+   "severity": "medium",
+   "title": "Desktop and mobile are blended in one row",
+   "detail": "Environment 'Web/mWeb' covers desktop and mobile web together.",
+   "planner_impact": "A mobile-only brief cannot tell how much of this reach is mobile, and bidding across both changes performance.",
+   "fix": "Publish separate web and mWeb reach and floors, or mark mobile share explicitly.",
+   "evidence": "",
+   "issue_id": "I-018"
+  },
+  {
+   "scope": "row",
+   "row": 5,
+   "entity_id": "netflix",
+   "code": "WALLED-GARDEN",
+   "severity": "critical",
+   "title": "Not buyable through open programmatic",
+   "detail": "netflix.com/ads.txt contains only 'netflix.com, 1, DIRECT', no SSP or reseller",
+   "planner_impact": "The line cannot be activated as a DV360 deal. A plan that includes it fails after it has been sold to the client.",
+   "fix": "Move the row to a platform-only buying path or remove it from the open-inventory console.",
+   "evidence": "netflix.com/ads.txt contains only 'netflix.com, 1, DIRECT', no SSP or reseller",
+   "issue_id": "I-019"
+  },
+  {
+   "scope": "row",
+   "row": 6,
+   "entity_id": "dainik-bhaskar",
+   "code": "REACH-SHARED-ACROSS-ROWS",
+   "severity": "high",
+   "title": "Reach overlaps with another row for the same publisher",
+   "detail": "This row belongs to Dainik Bhaskar, which appears in 2 rows. Its reach is not additive with the others.",
+   "planner_impact": "Adding rows for the same publisher inflates unique audience and understates frequency.",
+   "fix": "Report one de-duplicated reach per publisher and expose the surface split separately.",
+   "evidence": "",
+   "issue_id": "I-020"
+  },
+  {
+   "scope": "row",
+   "row": 6,
+   "entity_id": "dainik-bhaskar",
+   "code": "LANG-CONFLICT",
+   "severity": "high",
+   "title": "Marathi label on a Hindi publisher",
+   "detail": "bhaskar.com is the digital property of Dainik Bhaskar, a Hindi-language daily, and publishes Hindi. Marathi is not its language.",
+   "planner_impact": "A Hindi news buy either excludes this row or targets the wrong audience; a Marathi buy pays for reach it cannot use.",
+   "fix": "Set language to Hindi (or Hindi plus the other editions actually sold) and re-check the floor for the Hindi audience.",
+   "evidence": "Publisher's own site and brand language; see docs/data_analysis.md",
+   "issue_id": "I-021"
+  },
+  {
+   "scope": "row",
+   "row": 6,
+   "entity_id": "dainik-bhaskar",
+   "code": "DEVICE-BLENDED",
+   "severity": "medium",
+   "title": "Desktop and mobile are blended in one row",
+   "detail": "Environment 'Web/mWeb' covers desktop and mobile web together.",
+   "planner_impact": "A mobile-only brief cannot tell how much of this reach is mobile, and bidding across both changes performance.",
+   "fix": "Publish separate web and mWeb reach and floors, or mark mobile share explicitly.",
+   "evidence": "",
+   "issue_id": "I-022"
+  },
+  {
+   "scope": "row",
+   "row": 6,
+   "entity_id": "dainik-bhaskar",
+   "code": "FLOOR-PLACEHOLDER",
+   "severity": "low",
+   "title": "Floor equals the dataset default",
+   "detail": "INR 60 is repeated across unrelated publishers and formats, which looks like a default rather than a negotiated floor.",
+   "planner_impact": "Planners cannot trust the price column to compare inventory.",
+   "fix": "Confirm the floor per row with the seller and record who confirmed it and when.",
+   "evidence": "",
+   "issue_id": "I-023"
+  },
+  {
+   "scope": "row",
+   "row": 7,
+   "entity_id": "dainik-bhaskar",
+   "code": "REACH-SHARED-ACROSS-ROWS",
+   "severity": "high",
+   "title": "Reach overlaps with another row for the same publisher",
+   "detail": "This row belongs to Dainik Bhaskar, which appears in 2 rows. Its reach is not additive with the others.",
+   "planner_impact": "Adding rows for the same publisher inflates unique audience and understates frequency.",
+   "fix": "Report one de-duplicated reach per publisher and expose the surface split separately.",
+   "evidence": "",
+   "issue_id": "I-024"
+  },
+  {
+   "scope": "row",
+   "row": 7,
+   "entity_id": "dainik-bhaskar",
+   "code": "FLOOR-PLACEHOLDER",
+   "severity": "low",
+   "title": "Floor equals the dataset default",
+   "detail": "INR 60 is repeated across unrelated publishers and formats, which looks like a default rather than a negotiated floor.",
+   "planner_impact": "Planners cannot trust the price column to compare inventory.",
+   "fix": "Confirm the floor per row with the seller and record who confirmed it and when.",
+   "evidence": "",
+   "issue_id": "I-025"
+  },
+  {
+   "scope": "row",
+   "row": 8,
+   "entity_id": "zee-news",
+   "code": "LANG-UNVERIFIED",
+   "severity": "high",
+   "title": "Punjabi label on a Hindi news app",
+   "detail": "Zee News is a Hindi news brand. Zee Media does operate a Punjabi channel, so the label may belong to a different property that was merged into this row.",
+   "planner_impact": "A planner filtering for Hindi news never sees the row; a Punjabi buy is sold Hindi inventory.",
+   "fix": "Confirm the sold property (Zee News Hindi app versus a Punjabi channel) and correct the label before the row is quoted.",
+   "evidence": "Publisher's own site and brand language; see docs/data_analysis.md",
+   "issue_id": "I-026"
+  },
+  {
+   "scope": "row",
+   "row": 8,
+   "entity_id": "zee-news",
+   "code": "FLOOR-PLACEHOLDER",
+   "severity": "low",
+   "title": "Floor equals the dataset default",
+   "detail": "INR 60 is repeated across unrelated publishers and formats, which looks like a default rather than a negotiated floor.",
+   "planner_impact": "Planners cannot trust the price column to compare inventory.",
+   "fix": "Confirm the floor per row with the seller and record who confirmed it and when.",
+   "evidence": "",
+   "issue_id": "I-027"
+  },
+  {
+   "scope": "row",
+   "row": 9,
+   "entity_id": "ndtv",
+   "code": "REACH-SHARED-ACROSS-ROWS",
+   "severity": "high",
+   "title": "Reach overlaps with another row for the same publisher",
+   "detail": "This row belongs to NDTV, which appears in 3 rows. Its reach is not additive with the others.",
+   "planner_impact": "Adding rows for the same publisher inflates unique audience and understates frequency.",
+   "fix": "Report one de-duplicated reach per publisher and expose the surface split separately.",
+   "evidence": "",
+   "issue_id": "I-028"
+  },
+  {
+   "scope": "row",
+   "row": 9,
+   "entity_id": "ndtv",
+   "code": "DEVICE-BLENDED",
+   "severity": "medium",
+   "title": "Desktop and mobile are blended in one row",
+   "detail": "Environment 'Web/mWeb' covers desktop and mobile web together.",
+   "planner_impact": "A mobile-only brief cannot tell how much of this reach is mobile, and bidding across both changes performance.",
+   "fix": "Publish separate web and mWeb reach and floors, or mark mobile share explicitly.",
+   "evidence": "",
+   "issue_id": "I-029"
+  },
+  {
+   "scope": "row",
+   "row": 10,
+   "entity_id": "ndtv",
+   "code": "REACH-SHARED-ACROSS-ROWS",
+   "severity": "high",
+   "title": "Reach overlaps with another row for the same publisher",
+   "detail": "This row belongs to NDTV, which appears in 3 rows. Its reach is not additive with the others.",
+   "planner_impact": "Adding rows for the same publisher inflates unique audience and understates frequency.",
+   "fix": "Report one de-duplicated reach per publisher and expose the surface split separately.",
+   "evidence": "",
+   "issue_id": "I-030"
+  },
+  {
+   "scope": "row",
+   "row": 10,
+   "entity_id": "ndtv",
+   "code": "DEVICE-BLENDED",
+   "severity": "medium",
+   "title": "Desktop and mobile are blended in one row",
+   "detail": "Environment 'Web/mWeb' covers desktop and mobile web together.",
+   "planner_impact": "A mobile-only brief cannot tell how much of this reach is mobile, and bidding across both changes performance.",
+   "fix": "Publish separate web and mWeb reach and floors, or mark mobile share explicitly.",
+   "evidence": "",
+   "issue_id": "I-031"
+  },
+  {
+   "scope": "row",
+   "row": 10,
+   "entity_id": "ndtv",
+   "code": "FLOOR-PLACEHOLDER",
+   "severity": "low",
+   "title": "Floor equals the dataset default",
+   "detail": "INR 60 is repeated across unrelated publishers and formats, which looks like a default rather than a negotiated floor.",
+   "planner_impact": "Planners cannot trust the price column to compare inventory.",
+   "fix": "Confirm the floor per row with the seller and record who confirmed it and when.",
+   "evidence": "",
+   "issue_id": "I-032"
+  },
+  {
+   "scope": "row",
+   "row": 11,
+   "entity_id": "ndtv",
+   "code": "REACH-SHARED-ACROSS-ROWS",
+   "severity": "high",
+   "title": "Reach overlaps with another row for the same publisher",
+   "detail": "This row belongs to NDTV, which appears in 3 rows. Its reach is not additive with the others.",
+   "planner_impact": "Adding rows for the same publisher inflates unique audience and understates frequency.",
+   "fix": "Report one de-duplicated reach per publisher and expose the surface split separately.",
+   "evidence": "",
+   "issue_id": "I-033"
+  },
+  {
+   "scope": "row",
+   "row": 12,
+   "entity_id": "way2news",
+   "code": "REACH-SHARED-ACROSS-ROWS",
+   "severity": "high",
+   "title": "Reach overlaps with another row for the same publisher",
+   "detail": "This row belongs to Way2News, which appears in 2 rows. Its reach is not additive with the others.",
+   "planner_impact": "Adding rows for the same publisher inflates unique audience and understates frequency.",
+   "fix": "Report one de-duplicated reach per publisher and expose the surface split separately.",
+   "evidence": "",
+   "issue_id": "I-034"
+  },
+  {
+   "scope": "row",
+   "row": 12,
+   "entity_id": "way2news",
+   "code": "FLOOR-PLACEHOLDER",
+   "severity": "low",
+   "title": "Floor equals the dataset default",
+   "detail": "INR 60 is repeated across unrelated publishers and formats, which looks like a default rather than a negotiated floor.",
+   "planner_impact": "Planners cannot trust the price column to compare inventory.",
+   "fix": "Confirm the floor per row with the seller and record who confirmed it and when.",
+   "evidence": "",
+   "issue_id": "I-035"
+  },
+  {
+   "scope": "row",
+   "row": 12,
+   "entity_id": "way2news",
+   "code": "MEDIA-INCONSISTENT",
+   "severity": "medium",
+   "title": "Media type differs across rows for one publisher",
+   "detail": "Way2News appears with media types Display, Video.",
+   "planner_impact": "Formats drive creative and viewability expectations; one publisher cannot be both in the same buy without explanation.",
+   "fix": "State which surface sells which format and keep one format per row.",
+   "evidence": "",
+   "issue_id": "I-036"
+  },
+  {
+   "scope": "row",
+   "row": 13,
+   "entity_id": "way2news",
+   "code": "REACH-SHARED-ACROSS-ROWS",
+   "severity": "high",
+   "title": "Reach overlaps with another row for the same publisher",
+   "detail": "This row belongs to Way2News, which appears in 2 rows. Its reach is not additive with the others.",
+   "planner_impact": "Adding rows for the same publisher inflates unique audience and understates frequency.",
+   "fix": "Report one de-duplicated reach per publisher and expose the surface split separately.",
+   "evidence": "",
+   "issue_id": "I-037"
+  },
+  {
+   "scope": "row",
+   "row": 13,
+   "entity_id": "way2news",
+   "code": "LANG-FORMAT",
+   "severity": "medium",
+   "title": "Malformed language string",
+   "detail": "The language value 'Telugu, Tamil, + Hindi' contains a stray plus sign, so it will not parse into a controlled list.",
+   "planner_impact": "Filters and joins on language silently drop or misread the row.",
+   "fix": "Store one language per field or a clean comma-separated list with no free text.",
+   "evidence": "",
+   "issue_id": "I-038"
+  },
+  {
+   "scope": "row",
+   "row": 13,
+   "entity_id": "way2news",
+   "code": "TAXONOMY-MIXED",
+   "severity": "high",
+   "title": "Platform and environment mix device with channel",
+   "detail": "Platform 'Mobile OTT' and environment 'App, OTT' describe overlapping concepts, so neither column is a clean dimension.",
+   "planner_impact": "Device and channel filters return inconsistent sets, and mobile-only plans cannot be built reliably.",
+   "fix": "Split into channel and device with one controlled value each.",
+   "evidence": "",
+   "issue_id": "I-039"
+  },
+  {
+   "scope": "row",
+   "row": 13,
+   "entity_id": "way2news",
+   "code": "FLOOR-PLACEHOLDER",
+   "severity": "low",
+   "title": "Floor equals the dataset default",
+   "detail": "INR 60 is repeated across unrelated publishers and formats, which looks like a default rather than a negotiated floor.",
+   "planner_impact": "Planners cannot trust the price column to compare inventory.",
+   "fix": "Confirm the floor per row with the seller and record who confirmed it and when.",
+   "evidence": "",
+   "issue_id": "I-040"
+  },
+  {
+   "scope": "row",
+   "row": 13,
+   "entity_id": "way2news",
+   "code": "MEDIA-INCONSISTENT",
+   "severity": "medium",
+   "title": "Media type differs across rows for one publisher",
+   "detail": "Way2News appears with media types Display, Video.",
+   "planner_impact": "Formats drive creative and viewability expectations; one publisher cannot be both in the same buy without explanation.",
+   "fix": "State which surface sells which format and keep one format per row.",
+   "evidence": "",
+   "issue_id": "I-041"
+  },
+  {
+   "scope": "row",
+   "row": 14,
+   "entity_id": "dailyhunt",
+   "code": "LANG-NONACTIONABLE",
+   "severity": "medium",
+   "title": "Language is not a targetable value",
+   "detail": "'Multilingual' does not say which languages are sold, so the row cannot be matched to a Hindi brief with confidence.",
+   "planner_impact": "The planner either over-buys or skips a potentially strong aggregator.",
+   "fix": "List the top languages with their share of reach.",
+   "evidence": "",
+   "issue_id": "I-042"
+  },
+  {
+   "scope": "row",
+   "row": 14,
+   "entity_id": "dailyhunt",
+   "code": "DEVICE-BLENDED",
+   "severity": "medium",
+   "title": "Desktop and mobile are blended in one row",
+   "detail": "Environment 'Web/mWeb' covers desktop and mobile web together.",
+   "planner_impact": "A mobile-only brief cannot tell how much of this reach is mobile, and bidding across both changes performance.",
+   "fix": "Publish separate web and mWeb reach and floors, or mark mobile share explicitly.",
+   "evidence": "",
+   "issue_id": "I-043"
+  },
+  {
+   "scope": "row",
+   "row": 14,
+   "entity_id": "dailyhunt",
+   "code": "FLOOR-PLACEHOLDER",
+   "severity": "low",
+   "title": "Floor equals the dataset default",
+   "detail": "INR 60 is repeated across unrelated publishers and formats, which looks like a default rather than a negotiated floor.",
+   "planner_impact": "Planners cannot trust the price column to compare inventory.",
+   "fix": "Confirm the floor per row with the seller and record who confirmed it and when.",
+   "evidence": "",
+   "issue_id": "I-044"
+  },
+  {
+   "scope": "row",
+   "row": 15,
+   "entity_id": "roblox",
+   "code": "FLOOR-PLACEHOLDER",
+   "severity": "low",
+   "title": "Floor equals the dataset default",
+   "detail": "INR 60 is repeated across unrelated publishers and formats, which looks like a default rather than a negotiated floor.",
+   "planner_impact": "Planners cannot trust the price column to compare inventory.",
+   "fix": "Confirm the floor per row with the seller and record who confirmed it and when.",
+   "evidence": "",
+   "issue_id": "I-045"
+  },
+  {
+   "scope": "row",
+   "row": 16,
+   "entity_id": "sarkariresult",
+   "code": "DEVICE-BLENDED",
+   "severity": "medium",
+   "title": "Desktop and mobile are blended in one row",
+   "detail": "Environment 'Web/mWeb' covers desktop and mobile web together.",
+   "planner_impact": "A mobile-only brief cannot tell how much of this reach is mobile, and bidding across both changes performance.",
+   "fix": "Publish separate web and mWeb reach and floors, or mark mobile share explicitly.",
+   "evidence": "",
+   "issue_id": "I-046"
+  },
+  {
+   "scope": "row",
+   "row": 16,
+   "entity_id": "sarkariresult",
+   "code": "FLOOR-PLACEHOLDER",
+   "severity": "low",
+   "title": "Floor equals the dataset default",
+   "detail": "INR 60 is repeated across unrelated publishers and formats, which looks like a default rather than a negotiated floor.",
+   "planner_impact": "Planners cannot trust the price column to compare inventory.",
+   "fix": "Confirm the floor per row with the seller and record who confirmed it and when.",
+   "evidence": "",
+   "issue_id": "I-047"
+  }
+ ],
+ "dataset_issues": [
+  {
+   "scope": "dataset",
+   "row": "",
+   "entity_id": "",
+   "code": "REACH-DOUBLE-COUNT",
+   "severity": "critical",
+   "title": "Total reach is a sum of overlapping rows",
+   "detail": "The 16 rows add to 1059.8M reach, but there are only 11 publishers and 5 rows repeat a publisher already listed. Taking the largest surface per publisher gives 866.7M, a difference of 193.1M.",
+   "planner_impact": "Any shortlist that includes two rows of one publisher overstates unique audience. Frequency and budget split inherit the error.",
+   "fix": "Publish a de-duplicated reach per publisher, keep surface reach as a child figure, and show the overlap note in the console.",
+   "evidence": "",
+   "issue_id": "I-001"
+  },
+  {
+   "scope": "dataset",
+   "row": "",
+   "entity_id": "",
+   "code": "REACH-DEFINITION",
+   "severity": "high",
+   "title": "Reach has no definition",
+   "detail": "reach_m carries no period, geography, uniqueness rule or source. Integers and one-decimal values are mixed, which suggests several measurement sources merged without normalisation.",
+   "planner_impact": "Two planners reading the same number mean different things, and nobody can reproduce or defend it to a client.",
+   "fix": "Add reach_period, reach_geo, reach_basis (users or households) and source per row.",
+   "evidence": "",
+   "issue_id": "I-002"
+  },
+  {
+   "scope": "dataset",
+   "row": "",
+   "entity_id": "",
+   "code": "FLOOR-UNIT",
+   "severity": "medium",
+   "title": "Price columns are unlabelled",
+   "detail": "floor_cpm_inr is assumed to be a gross INR CPM. Auction type (open, PMP, preferred), tax basis and deal id are absent.",
+   "planner_impact": "A cheap looking row may be a net price, a different auction type or a different currency basis.",
+   "fix": "Add currency, price basis, auction type and deal id to every row.",
+   "evidence": "",
+   "issue_id": "I-003"
+  },
+  {
+   "scope": "dataset",
+   "row": "",
+   "entity_id": "",
+   "code": "FLOOR-FLAT",
+   "severity": "medium",
+   "title": "Most floors are one repeated value",
+   "detail": "9 of 16 rows sit at exactly INR 60 across different publishers, languages and formats.",
+   "planner_impact": "The price column looks like a placeholder, so floor-based ranking cannot be trusted.",
+   "fix": "Confirm floors with sellers and flag rows that still carry the default.",
+   "evidence": "",
+   "issue_id": "I-004"
+  },
+  {
+   "scope": "dataset",
+   "row": "",
+   "entity_id": "",
+   "code": "TAXONOMY-SPLIT",
+   "severity": "high",
+   "title": "Two taxonomy systems share four columns",
+   "detail": "Three rows use 'Mobile OTT' as a platform and 'App, OTT' as an environment, while ten rows use Web/mWeb. Channel, device and distribution model are being encoded in the same cells.",
+   "planner_impact": "Filters and facets built on these columns cannot be combined, which is exactly what a mobile-only brief needs.",
+   "fix": "Adopt channel, device and distribution model as three separate controlled fields.",
+   "evidence": "",
+   "issue_id": "I-005"
+  },
+  {
+   "scope": "dataset",
+   "row": "",
+   "entity_id": "",
+   "code": "AUDIENCE-ORPHAN",
+   "severity": "high",
+   "title": "The only audience split belongs to a publisher that is not on sale",
+   "detail": "The tv9hindi.com split has no matching inventory row; tv9hindi.com does not appear anywhere in the 16 rows. Conversely 15 of 16 rows have no audience data.",
+   "planner_impact": "The console shows audience richness it cannot deliver, and the one publisher with a split cannot be bought.",
+   "fix": "Join audience to a purchasable entity id and show coverage ('audience available: 1 of 11 publishers').",
+   "evidence": "",
+   "issue_id": "I-006"
+  },
+  {
+   "scope": "dataset",
+   "row": "",
+   "entity_id": "",
+   "code": "AUDIENCE-INCOME-SUM",
+   "severity": "high",
+   "title": "Income buckets sum to 101.0%",
+   "detail": "Premium 4, Upper-Middle 12, Middle 27, Lower-Middle 33 and Value 25 add to 101.0, so at least one bucket is rounded or wrong.",
+   "planner_impact": "Any income index or premium-audience estimate inherits a 1 point error, and the row is visibly not quality checked.",
+   "fix": "Reconcile to 100 with the provider and store the raw counts, not just rounded shares.",
+   "evidence": "",
+   "issue_id": "I-007"
+  },
+  {
+   "scope": "dataset",
+   "row": "",
+   "entity_id": "",
+   "code": "AUDIENCE-NO-GEO",
+   "severity": "high",
+   "title": "Audience split is national only",
+   "detail": "There is no state or city cut, so the UP-specific brief cannot be sized from the data even for tv9hindi.com.",
+   "planner_impact": "A planner cannot tell whether the audience is concentrated in the target state.",
+   "fix": "Add state and top-city cuts, or name the geography each split covers.",
+   "evidence": "",
+   "issue_id": "I-008"
+  },
+  {
+   "scope": "dataset",
+   "row": "",
+   "entity_id": "",
+   "code": "AUDIENCE-NO-JOINT",
+   "severity": "high",
+   "title": "Only marginal distributions are available",
+   "detail": "Gender and age are separate marginals. Women 25-34 can only be produced by multiplying shares and assuming independence, which the data does not justify.",
+   "planner_impact": "The exact cell the brief asks for cannot be measured, only guessed. The mechanical estimate is 1.78M of 18M, with unknown error.",
+   "fix": "Store joint gender by age cells, or at least publish the intersection for the top two age bands.",
+   "evidence": "",
+   "issue_id": "I-009"
+  },
+  {
+   "scope": "dataset",
+   "row": "",
+   "entity_id": "",
+   "code": "AUDIENCE-NO-SOURCE",
+   "severity": "medium",
+   "title": "Audience data has no provenance",
+   "detail": "No panel or provider, sample size, field dates or methodology. Values are single decimals with no confidence interval.",
+   "planner_impact": "The split cannot be defended in a client conversation or compared with a second source.",
+   "fix": "Add provider, method, sample, field period and collected_at fields.",
+   "evidence": "",
+   "issue_id": "I-010"
+  },
+  {
+   "scope": "dataset",
+   "row": "",
+   "entity_id": "",
+   "code": "PROVENANCE",
+   "severity": "high",
+   "title": "Rows have no audit trail",
+   "detail": "No seller id, deal id, publisher domain, source system or updated_at per row, and no owner for corrections.",
+   "planner_impact": "When a floor or language is wrong nobody can trace which feed produced it or who to ask.",
+   "fix": "Add provenance fields and a per-row last_verified_at with the evidence link.",
+   "evidence": "",
+   "issue_id": "I-011"
+  }
+ ],
+ "top_findings": [
+  {
+   "rank": 1,
+   "title": "Reach is additive across rows for the same publisher",
+   "codes": [
+    "REACH-DOUBLE-COUNT",
+    "REACH-SHARED-ACROSS-ROWS",
+    "REACH-DEFINITION"
+   ],
+   "harm": "Audience sizing and frequency are wrong before a single impression runs. A shortlist of JioHotstar plus NDTV plus Dainik Bhaskar reads as 589.6M reach that cannot exist as unique people.",
+   "fix": "Carry reach per entity and per surface, publish a de-duplicated entity total, and add a shared-reach note whenever two rows belong to one publisher."
+  },
+  {
+   "rank": 2,
+   "title": "Walled gardens are presented as open DV360 inventory",
+   "codes": [
+    "WALLED-GARDEN"
+   ],
+   "harm": "Three rows (facebook.com, whatsapp.com, Netflix) cannot be activated through the path the console implies. A plan built on them fails at activation, after the planner has already promised the client the reach.",
+   "fix": "Tag every row with its buying path (open exchange, PMP, platform API) and hide or clearly label rows that are not buyable in DV360."
+  },
+  {
+   "rank": 3,
+   "title": "Language labels contradict the publishers",
+   "codes": [
+    "LANG-CONFLICT",
+    "LANG-UNVERIFIED",
+    "LANG-FORMAT",
+    "LANG-NONACTIONABLE"
+   ],
+   "harm": "Language is the planner's first filter. A wrong label silently removes real inventory from consideration or sells the wrong audience, and the spend looks fine in reporting.",
+   "fix": "Normalise to a controlled list, validate against the publisher's own site and app store listing, and store the evidence date."
+  },
+  {
+   "rank": 4,
+   "title": "Platform and environment columns mix device with channel",
+   "codes": [
+    "TAXONOMY-MIXED",
+    "DEVICE-BLENDED",
+    "MEDIA-INCONSISTENT"
+   ],
+   "harm": "A mobile-only brief cannot be filtered reliably. 'Mobile OTT' as a platform and 'App, OTT' as an environment describe overlapping ideas, and Web/mWeb hides whether mobile web is actually available.",
+   "fix": "Split into channel (Web, App, CTV) and device (Mobile, Desktop, Connected TV, Mixed) and require one value per column."
+  },
+  {
+   "rank": 5,
+   "title": "Audience data cannot answer the brief it exists for",
+   "codes": [
+    "AUDIENCE-ORPHAN",
+    "AUDIENCE-NO-JOINT",
+    "AUDIENCE-NO-GEO",
+    "AUDIENCE-INCOME-SUM"
+   ],
+   "harm": "The only audience split belongs to a publisher that is not in the inventory table, is national, and gives marginals only. The UP women 25-34 question cannot be answered, yet the console presents audience data as if it can.",
+   "fix": "Attach audience to a purchasable entity, add state and city cuts, store joint gender by age cells, and show coverage per row instead of one example."
+  }
+ ],
+ "audience": {
+  "publisher": "tv9hindi.com",
+  "reach_m": 18.0,
+  "in_inventory": false,
+  "gender": [
+   {
+    "bucket": "Male",
+    "share": 62.0
+   },
+   {
+    "bucket": "Female",
+    "share": 38.0
+   }
+  ],
+  "age": [
+   {
+    "bucket": "18-24",
+    "share": 18.0
+   },
+   {
+    "bucket": "25-34",
+    "share": 26.0
+   },
+   {
+    "bucket": "35-44",
+    "share": 24.0
+   },
+   {
+    "bucket": "45-54",
+    "share": 14.0
+   },
+   {
+    "bucket": "55+",
+    "share": 18.0
+   }
+  ],
+  "income": [
+   {
+    "bucket": "Premium (100000+)",
+    "share": 4.0
+   },
+   {
+    "bucket": "Upper-Middle (60000-99999)",
+    "share": 12.0
+   },
+   {
+    "bucket": "Middle (30000-59999)",
+    "share": 27.0
+   },
+   {
+    "bucket": "Lower-Middle (15000-29999)",
+    "share": 33.0
+   },
+   {
+    "bucket": "Value (under 15000)",
+    "share": 25.0
+   }
+  ],
+  "sums": {
+   "gender": 100.0,
+   "age": 100.0,
+   "income": 101.0
+  },
+  "mechanical_women_25_34_m": 1.78,
+  "notes": [
+   "Only one of 11 publishers has any audience split, and that publisher has no inventory row.",
+   "Gender and age are marginals, so the women 25-34 cell is a multiplication, not a measurement.",
+   "No state or city cut, so Uttar Pradesh cannot be sized.",
+   "Income buckets sum to 101.0%."
+  ]
+ },
+ "planner": {
+  "results": [
+   {
+    "row": 7,
+    "site_or_app": "Dainik Bhaskar",
+    "canonical_name": "Dainik Bhaskar",
+    "channel": "App",
+    "device": "Mobile",
+    "languages": [
+     "Hindi"
+    ],
+    "language_raw": "Hindi",
+    "language_corrected": false,
+    "floor_cpm_inr": 60.0,
+    "reach_m": 22.5,
+    "trust_score": 75,
+    "verification": "unverified",
+    "score": 90,
+    "score_parts": [
+     {
+      "label": "Language evidence",
+      "points": 30,
+      "max": 30,
+      "note": "Hindi only"
+     },
+     {
+      "label": "News vertical",
+      "points": 25,
+      "max": 25,
+      "note": "News publisher"
+     },
+     {
+      "label": "Mobile delivery",
+      "points": 20,
+      "max": 20,
+      "note": "Mobile app"
+     },
+     {
+      "label": "Floor under INR 100",
+      "points": 15,
+      "max": 15,
+      "note": "INR 60"
+     },
+     {
+      "label": "UP + women 25-34 evidence",
+      "points": 0,
+      "max": 10,
+      "note": "No state or joint gender-age data for this row"
+     }
+    ],
+    "gaps": [
+     "Seller evidence missing or contradicted (unverified)",
+     "No Uttar Pradesh reach or share",
+     "No women 25-34 cell, only marginals at best",
+     "Row issues: REACH-SHARED-ACROSS-ROWS, FLOOR-PLACEHOLDER"
+    ],
+    "flagged": false
+   },
+   {
+    "row": 8,
+    "site_or_app": "Zee News",
+    "canonical_name": "Zee News",
+    "channel": "App",
+    "device": "Mobile",
+    "languages": [
+     "Hindi"
+    ],
+    "language_raw": "Punjabi",
+    "language_corrected": true,
+    "floor_cpm_inr": 60.0,
+    "reach_m": 9.0,
+    "trust_score": 75,
+    "verification": "unverified",
+    "score": 90,
+    "score_parts": [
+     {
+      "label": "Language evidence",
+      "points": 30,
+      "max": 30,
+      "note": "Exported as Punjabi, corrected to Hindi on publisher evidence"
+     },
+     {
+      "label": "News vertical",
+      "points": 25,
+      "max": 25,
+      "note": "News publisher"
+     },
+     {
+      "label": "Mobile delivery",
+      "points": 20,
+      "max": 20,
+      "note": "Mobile app"
+     },
+     {
+      "label": "Floor under INR 100",
+      "points": 15,
+      "max": 15,
+      "note": "INR 60"
+     },
+     {
+      "label": "UP + women 25-34 evidence",
+      "points": 0,
+      "max": 10,
+      "note": "No state or joint gender-age data for this row"
+     }
+    ],
+    "gaps": [
+     "Language label is wrong as exported (Punjabi)",
+     "Seller evidence missing or contradicted (unverified)",
+     "No Uttar Pradesh reach or share",
+     "No women 25-34 cell, only marginals at best",
+     "Row issues: LANG-UNVERIFIED, FLOOR-PLACEHOLDER"
+    ],
+    "flagged": false
+   },
+   {
+    "row": 11,
+    "site_or_app": "NDTV",
+    "canonical_name": "NDTV",
+    "channel": "App",
+    "device": "Mobile",
+    "languages": [
+     "English",
+     "Hindi"
+    ],
+    "language_raw": "English, Hindi",
+    "language_corrected": false,
+    "floor_cpm_inr": 80.0,
+    "reach_m": 12.2,
+    "trust_score": 80,
+    "verification": "unverified",
+    "score": 82,
+    "score_parts": [
+     {
+      "label": "Language evidence",
+      "points": 22,
+      "max": 30,
+      "note": "Hindi among English and Hindi"
+     },
+     {
+      "label": "News vertical",
+      "points": 25,
+      "max": 25,
+      "note": "News publisher"
+     },
+     {
+      "label": "Mobile delivery",
+      "points": 20,
+      "max": 20,
+      "note": "Mobile app"
+     },
+     {
+      "label": "Floor under INR 100",
+      "points": 15,
+      "max": 15,
+      "note": "INR 80"
+     },
+     {
+      "label": "UP + women 25-34 evidence",
+      "points": 0,
+      "max": 10,
+      "note": "No state or joint gender-age data for this row"
+     }
+    ],
+    "gaps": [
+     "Seller evidence missing or contradicted (unverified)",
+     "No Uttar Pradesh reach or share",
+     "No women 25-34 cell, only marginals at best",
+     "Row issues: REACH-SHARED-ACROSS-ROWS"
+    ],
+    "flagged": false
+   },
+   {
+    "row": 16,
+    "site_or_app": "sarkariresult.com",
+    "canonical_name": "sarkariresult.com",
+    "channel": "Web",
+    "device": "Mixed",
+    "languages": [
+     "Hindi"
+    ],
+    "language_raw": "Hindi",
+    "language_corrected": false,
+    "floor_cpm_inr": 60.0,
+    "reach_m": 27.0,
+    "trust_score": 85,
+    "verification": "unverified",
+    "score": 57,
+    "score_parts": [
+     {
+      "label": "Language evidence",
+      "points": 30,
+      "max": 30,
+      "note": "Hindi only"
+     },
+     {
+      "label": "News vertical",
+      "points": 0,
+      "max": 25,
+      "note": "Utility publisher"
+     },
+     {
+      "label": "Mobile delivery",
+      "points": 12,
+      "max": 20,
+      "note": "Web/mWeb, mobile share not separated"
+     },
+     {
+      "label": "Floor under INR 100",
+      "points": 15,
+      "max": 15,
+      "note": "INR 60"
+     },
+     {
+      "label": "UP + women 25-34 evidence",
+      "points": 0,
+      "max": 10,
+      "note": "No state or joint gender-age data for this row"
+     }
+    ],
+    "gaps": [
+     "Seller evidence missing or contradicted (unverified)",
+     "Not a pure mobile app buy",
+     "Not a news publisher",
+     "No Uttar Pradesh reach or share",
+     "No women 25-34 cell, only marginals at best",
+     "Row issues: DEVICE-BLENDED, FLOOR-PLACEHOLDER"
+    ],
+    "flagged": false
+   },
+   {
+    "row": 14,
+    "site_or_app": "dailyhunt.in",
+    "canonical_name": "Dailyhunt",
+    "channel": "Web",
+    "device": "Mixed",
+    "languages": [],
+    "language_raw": "Multilingual",
+    "language_corrected": false,
+    "floor_cpm_inr": 60.0,
+    "reach_m": 13.5,
+    "trust_score": 75,
+    "verification": "unverified",
+    "score": 55,
+    "score_parts": [
+     {
+      "label": "Language evidence",
+      "points": 10,
+      "max": 30,
+      "note": "Multilingual, so Hindi is not confirmed"
+     },
+     {
+      "label": "News vertical",
+      "points": 18,
+      "max": 25,
+      "note": "News aggregator, not a single newsroom"
+     },
+     {
+      "label": "Mobile delivery",
+      "points": 12,
+      "max": 20,
+      "note": "Web/mWeb, mobile share not separated"
+     },
+     {
+      "label": "Floor under INR 100",
+      "points": 15,
+      "max": 15,
+      "note": "INR 60"
+     },
+     {
+      "label": "UP + women 25-34 evidence",
+      "points": 0,
+      "max": 10,
+      "note": "No state or joint gender-age data for this row"
+     }
+    ],
+    "gaps": [
+     "Seller evidence missing or contradicted (unverified)",
+     "Not a pure mobile app buy",
+     "Not a news publisher",
+     "No Uttar Pradesh reach or share",
+     "No women 25-34 cell, only marginals at best",
+     "Row issues: LANG-NONACTIONABLE, DEVICE-BLENDED, FLOOR-PLACEHOLDER"
+    ],
+    "flagged": false
+   },
+   {
+    "row": 6,
+    "site_or_app": "bhaskar.com",
+    "canonical_name": "Dainik Bhaskar",
+    "channel": "Web",
+    "device": "Mixed",
+    "languages": [
+     "Hindi"
+    ],
+    "language_raw": "Marathi",
+    "language_corrected": true,
+    "floor_cpm_inr": 60.0,
+    "reach_m": 31.5,
+    "trust_score": 45,
+    "verification": "verified",
+    "score": 82,
+    "score_parts": [
+     {
+      "label": "Language evidence",
+      "points": 30,
+      "max": 30,
+      "note": "Exported as Marathi, corrected to Hindi on publisher evidence"
+     },
+     {
+      "label": "News vertical",
+      "points": 25,
+      "max": 25,
+      "note": "News publisher"
+     },
+     {
+      "label": "Mobile delivery",
+      "points": 12,
+      "max": 20,
+      "note": "Web/mWeb, mobile share not separated"
+     },
+     {
+      "label": "Floor under INR 100",
+      "points": 15,
+      "max": 15,
+      "note": "INR 60"
+     },
+     {
+      "label": "UP + women 25-34 evidence",
+      "points": 0,
+      "max": 10,
+      "note": "No state or joint gender-age data for this row"
+     }
+    ],
+    "gaps": [
+     "Language label is wrong as exported (Marathi)",
+     "Not a pure mobile app buy",
+     "No Uttar Pradesh reach or share",
+     "No women 25-34 cell, only marginals at best",
+     "Row issues: REACH-SHARED-ACROSS-ROWS, LANG-CONFLICT, DEVICE-BLENDED, FLOOR-PLACEHOLDER"
+    ],
+    "flagged": true
+   },
+   {
+    "row": 13,
+    "site_or_app": "Way2News - Short News App",
+    "canonical_name": "Way2News",
+    "channel": "App",
+    "device": "Mobile",
+    "languages": [
+     "Telugu",
+     "Tamil",
+     "Hindi"
+    ],
+    "language_raw": "Telugu, Tamil, + Hindi",
+    "language_corrected": false,
+    "floor_cpm_inr": 60.0,
+    "reach_m": 10.0,
+    "trust_score": 35,
+    "verification": "unverified",
+    "score": 82,
+    "score_parts": [
+     {
+      "label": "Language evidence",
+      "points": 22,
+      "max": 30,
+      "note": "Hindi among Telugu and Tamil and Hindi"
+     },
+     {
+      "label": "News vertical",
+      "points": 25,
+      "max": 25,
+      "note": "News publisher"
+     },
+     {
+      "label": "Mobile delivery",
+      "points": 20,
+      "max": 20,
+      "note": "Mobile app"
+     },
+     {
+      "label": "Floor under INR 100",
+      "points": 15,
+      "max": 15,
+      "note": "INR 60"
+     },
+     {
+      "label": "UP + women 25-34 evidence",
+      "points": 0,
+      "max": 10,
+      "note": "No state or joint gender-age data for this row"
+     }
+    ],
+    "gaps": [
+     "Seller evidence missing or contradicted (unverified)",
+     "No Uttar Pradesh reach or share",
+     "No women 25-34 cell, only marginals at best",
+     "Row issues: REACH-SHARED-ACROSS-ROWS, LANG-FORMAT, TAXONOMY-MIXED, FLOOR-PLACEHOLDER, MEDIA-INCONSISTENT"
+    ],
+    "flagged": true
+   }
+  ],
+  "excluded": [
+   {
+    "row": 1,
+    "site_or_app": "JioHotstar",
+    "reason": "Floor at or above INR 100 (218)"
+   },
+   {
+    "row": 2,
+    "site_or_app": "JioHotstar",
+    "reason": "Floor at or above INR 100 (260)"
+   },
+   {
+    "row": 3,
+    "site_or_app": "facebook.com",
+    "reason": "No Hindi in language list (English)"
+   },
+   {
+    "row": 4,
+    "site_or_app": "whatsapp.com",
+    "reason": "No Hindi in language list (English)"
+   },
+   {
+    "row": 5,
+    "site_or_app": "Netflix",
+    "reason": "Floor at or above INR 100 (650)"
+   },
+   {
+    "row": 9,
+    "site_or_app": "ndtv.com",
+    "reason": "No Hindi in language list (English)"
+   },
+   {
+    "row": 10,
+    "site_or_app": "ndtv.in",
+    "reason": "No Hindi in language list (English)"
+   },
+   {
+    "row": 12,
+    "site_or_app": "Way2News",
+    "reason": "No Hindi in language list (Telugu)"
+   },
+   {
+    "row": 15,
+    "site_or_app": "Roblox",
+    "reason": "No Hindi in language list (English)"
+   }
+  ],
+  "hidden_by_bad_label": [
+   {
+    "row": 6,
+    "site_or_app": "bhaskar.com",
+    "exported_language": "Marathi",
+    "would_be": "Hindi",
+    "note": "A filter on the exported language value never returns this row."
+   },
+   {
+    "row": 8,
+    "site_or_app": "Zee News",
+    "exported_language": "Punjabi",
+    "would_be": "Hindi",
+    "note": "A filter on the exported language value never returns this row."
+   }
+  ],
+  "console_requirements": [
+   "A de-duplicated publisher entity with surface-level children, so reach is never summed across rows of one publisher.",
+   "Channel and device as separate filters (App, Web, CTV x Mobile, Desktop, Connected TV) with no blended Web/mWeb rows in a mobile-only result.",
+   "Language normalised to a controlled list, with the evidence source and last checked date shown on the row.",
+   "State and city reach for every row, not just a national total.",
+   "Joint gender by age cells, so women 25-34 is measured rather than multiplied out of two marginals.",
+   "A buying path per row: open exchange, PMP or platform-only, plus the seller and deal id.",
+   "A trust score and issue badge on every row, with the ability to filter to rows that have passed seller verification.",
+   "A 'why this row' explanation in results, listing which constraints matched and which are unknown, so the planner sees gaps instead of a single rank."
+  ]
+ },
+ "entities": [
+  {
+   "entity_id": "jiohotstar",
+   "canonical_name": "JioHotstar",
+   "vertical": "streaming",
+   "verification": "verified",
+   "rows": [
+    1,
+    2
+   ]
+  },
+  {
+   "entity_id": "facebook",
+   "canonical_name": "facebook.com",
+   "vertical": "social",
+   "verification": "rejected",
+   "rows": [
+    3
+   ]
+  },
+  {
+   "entity_id": "whatsapp",
+   "canonical_name": "whatsapp.com",
+   "vertical": "social",
+   "verification": "rejected",
+   "rows": [
+    4
+   ]
+  },
+  {
+   "entity_id": "netflix",
+   "canonical_name": "Netflix",
+   "vertical": "streaming",
+   "verification": "rejected",
+   "rows": [
+    5
+   ]
+  },
+  {
+   "entity_id": "dainik-bhaskar",
+   "canonical_name": "Dainik Bhaskar",
+   "vertical": "news",
+   "verification": "verified",
+   "rows": [
+    6,
+    7
+   ]
+  },
+  {
+   "entity_id": "zee-news",
+   "canonical_name": "Zee News",
+   "vertical": "news",
+   "verification": "unverified",
+   "rows": [
+    8
+   ]
+  },
+  {
+   "entity_id": "ndtv",
+   "canonical_name": "NDTV",
+   "vertical": "news",
+   "verification": "verified",
+   "rows": [
+    9,
+    10,
+    11
+   ]
+  },
+  {
+   "entity_id": "way2news",
+   "canonical_name": "Way2News",
+   "vertical": "news",
+   "verification": "unverified",
+   "rows": [
+    12,
+    13
+   ]
+  },
+  {
+   "entity_id": "dailyhunt",
+   "canonical_name": "Dailyhunt",
+   "vertical": "aggregator",
+   "verification": "unverified",
+   "rows": [
+    14
+   ]
+  },
+  {
+   "entity_id": "roblox",
+   "canonical_name": "Roblox",
+   "vertical": "gaming",
+   "verification": "unverified",
+   "rows": [
+    15
+   ]
+  },
+  {
+   "entity_id": "sarkariresult",
+   "canonical_name": "sarkariresult.com",
+   "vertical": "utility",
+   "verification": "unverified",
+   "rows": [
+    16
+   ]
+  }
+ ]
+}
