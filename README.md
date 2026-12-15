@@ -23,16 +23,16 @@ Top planner matches for "Hindi news, mobile, Uttar Pradesh, women 25-34, floor u
 ## Dashboard Preview
 
 ### Executive Overview
-![Executive Overview](assets/screenshots/overview.png)
+![Executive Overview](docs/screenshots/overview.png)
 
 ### Inventory Explorer & Slide-over Defect Inspector
-![Inventory Explorer](assets/screenshots/inventory.png)
+![Inventory Explorer](docs/screenshots/inventory.png)
 
 ### Planner Brief Simulation
-![Planner Brief Simulation](assets/screenshots/planner-brief.png)
+![Planner Brief Simulation](docs/screenshots/planner-brief.png)
 
 ### Public Source Verification
-![Public Source Verification](assets/screenshots/verification.png)
+![Public Source Verification](docs/screenshots/verification.png)
 
 ## Run it
 

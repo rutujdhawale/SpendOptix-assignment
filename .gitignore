@@ -2,7 +2,7 @@ __pycache__/
 *.py[cod]
 .pytest_cache/
 .env
-docs/
+docs/*.md
 .venv/
 venv/
 node_modules/
